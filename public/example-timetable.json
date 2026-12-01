@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "1.0",
+  "testData": true,
+  "selectedTerm": {
+    "acadyear": "2569",
+    "semester": "1"
+  },
+  "courses": [
+    {
+      "courseCode": "88000001",
+      "courseCodeFull": "88000001-65",
+      "courseName": "Software Engineering",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000002",
+      "courseCodeFull": "88000002-65",
+      "courseName": "Data Structures and Algorithms",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000003",
+      "courseCodeFull": "88000003-65",
+      "courseName": "Database Systems",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000004",
+      "courseCodeFull": "88000004-65",
+      "courseName": "Computer Organization",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000005",
+      "courseCodeFull": "88000005-65",
+      "courseName": "Web Programming",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000006",
+      "courseCodeFull": "88000006-65",
+      "courseName": "Probability and Statistics",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000007",
+      "courseCodeFull": "88000007-65",
+      "courseName": "Human Computer Interaction",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000008",
+      "courseCodeFull": "88000008-65",
+      "courseName": "Academic English",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    },
+    {
+      "courseCode": "88000009",
+      "courseCodeFull": "88000009-65",
+      "courseName": "Physical Education",
+      "section": "1",
+      "credits": "3",
+      "exams": {
+        "midterm": null,
+        "final": null
+      }
+    }
+  ],
+  "weeklyClasses": [
+    {
+      "day": "monday",
+      "courseCode": "88000001",
+      "courseCodeFull": "88000001-65",
+      "courseName": "Software Engineering",
+      "section": "1",
+      "room": "IF-5T05",
+      "startTime": "08:00",
+      "endTime": "09:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "monday",
+      "courseCode": "88000002",
+      "courseCodeFull": "88000002-65",
+      "courseName": "Data Structures and Algorithms",
+      "section": "1",
+      "room": "IF-5T05",
+      "startTime": "10:00",
+      "endTime": "11:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "monday",
+      "courseCode": "88000003",
+      "courseCodeFull": "88000003-65",
+      "courseName": "Database Systems",
+      "section": "1",
+      "room": "IF-3M210",
+      "startTime": "13:00",
+      "endTime": "14:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "monday",
+      "courseCode": "88000004",
+      "courseCodeFull": "88000004-65",
+      "courseName": "Computer Organization",
+      "section": "1",
+      "room": "IF-5T05",
+      "startTime": "15:00",
+      "endTime": "16:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "tuesday",
+      "courseCode": "88000005",
+      "courseCodeFull": "88000005-65",
+      "courseName": "Web Programming",
+      "section": "1",
+      "room": "IF-4C01",
+      "startTime": "09:00",
+      "endTime": "11:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "tuesday",
+      "courseCode": "88000006",
+      "courseCodeFull": "88000006-65",
+      "courseName": "Probability and Statistics",
+      "section": "1",
+      "room": "IF-5T05",
+      "startTime": "17:00",
+      "endTime": "18:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "wednesday",
+      "courseCode": "88000007",
+      "courseCodeFull": "88000007-65",
+      "courseName": "Human Computer Interaction",
+      "section": "1",
+      "room": "IF-5T01",
+      "startTime": "10:00",
+      "endTime": "11:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "wednesday",
+      "courseCode": "88000008",
+      "courseCodeFull": "88000008-65",
+      "courseName": "Academic English",
+      "section": "1",
+      "room": "IF-5T05",
+      "startTime": "16:00",
+      "endTime": "18:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "friday",
+      "courseCode": "88000009",
+      "courseCodeFull": "88000009-65",
+      "courseName": "Physical Education",
+      "section": "1",
+      "room": "เรียนออนไลน์",
+      "startTime": "08:00",
+      "endTime": "09:50",
+      "locationType": "online",
+      "courseMatched": true
+    },
+    {
+      "day": "friday",
+      "courseCode": "88000001",
+      "courseCodeFull": "88000001-65",
+      "courseName": "Software Engineering",
+      "section": "1",
+      "room": "IF-3C03",
+      "startTime": "10:00",
+      "endTime": "11:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "friday",
+      "courseCode": "88000002",
+      "courseCodeFull": "88000002-65",
+      "courseName": "Data Structures and Algorithms",
+      "section": "1",
+      "room": "IF-4C02",
+      "startTime": "13:00",
+      "endTime": "14:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "friday",
+      "courseCode": "88000003",
+      "courseCodeFull": "88000003-65",
+      "courseName": "Database Systems",
+      "section": "1",
+      "room": "IF-3C01",
+      "startTime": "15:00",
+      "endTime": "16:50",
+      "locationType": "room",
+      "courseMatched": true
+    },
+    {
+      "day": "saturday",
+      "courseCode": "88000004",
+      "courseCodeFull": "88000004-65",
+      "courseName": "Computer Organization",
+      "section": "1",
+      "room": "เรียนออนไลน์",
+      "startTime": "17:00",
+      "endTime": "18:50",
+      "locationType": "online",
+      "courseMatched": true
+    }
+  ],
+  "warnings": [
+    "TEST DATA: Synthetic fixture. Not live REG data."
+  ]
+}

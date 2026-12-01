@@ -1,0 +1,10 @@
+import {afterEach,it,expect,vi} from 'vitest';
+import {render,screen,cleanup} from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import {LoginForm} from '../../frontend/components/LoginForm';
+afterEach(cleanup);
+const props={lang:'th' as const,enabled:true,checking:false,pending:false,onSubmit:vi.fn(),onRetry:vi.fn()};
+it('submits REG credentials to its real handler, clears password, and preserves username for retry',async()=>{const user=userEvent.setup(),submit=vi.fn();render(<LoginForm {...props} onSubmit={submit}/>);await user.type(screen.getByLabelText('รหัสนิสิต / ชื่อผู้ใช้'),'68160000');await user.type(screen.getByLabelText('รหัสผ่าน'),'TEST_PASSWORD');await user.click(screen.getByRole('button',{name:'เข้าสู่ระบบ'}));expect(submit).toHaveBeenCalledWith({username:'68160000',password:'TEST_PASSWORD'});expect(screen.getByLabelText('รหัสผ่าน')).toHaveValue('');expect(screen.getByLabelText('รหัสนิสิต / ชื่อผู้ใช้')).toHaveValue('68160000');});
+it('does not submit until the backend and CSRF session are ready',()=>{render(<LoginForm {...props} checking enabled={false}/>);expect(screen.getByRole('button',{name:'กำลังเชื่อมต่อระบบ…'})).toBeDisabled();});
+it('disables submission while verifying REG and makes failure readable',()=>{render(<LoginForm {...props} pending error="REG ปฏิเสธการเข้าสู่ระบบ"/>);expect(screen.getByRole('button',{name:'กำลังยืนยันกับ REG…'})).toBeDisabled();expect(screen.getByRole('alert')).toHaveTextContent('REG ปฏิเสธการเข้าสู่ระบบ');});
+it('password visibility is explicit and retry remains available when backend is unavailable',async()=>{const user=userEvent.setup(),retry=vi.fn();render(<LoginForm {...props} enabled={false} onRetry={retry}/>);await user.click(screen.getByRole('button',{name:'แสดงรหัสผ่าน'}));expect(screen.getByLabelText('รหัสผ่าน')).toHaveAttribute('type','text');await user.click(screen.getByRole('button',{name:'ซ่อนรหัสผ่าน'}));expect(screen.getByLabelText('รหัสผ่าน')).toHaveAttribute('type','password');await user.click(screen.getByRole('button',{name:'เชื่อมต่อใหม่'}));expect(retry).toHaveBeenCalledTimes(1);});
